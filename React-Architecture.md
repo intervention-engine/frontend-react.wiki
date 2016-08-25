@@ -6,7 +6,11 @@
 
 ```
 app/components/
-├── Header.js
+├── Header
+|   ├── Header.js
+|   ├── Logo.js
+|   ├── Nav.js
+|   ├── PageHeader.js
 ├── PatientList
 |   ├── PatientList.js
 |   ├── PatientListSelectors
