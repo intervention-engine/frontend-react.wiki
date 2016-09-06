@@ -6,7 +6,7 @@
 POPULATION: array of objects
 ├── id: string
 ├── meta: object
-|   └── last_updated: string
+|   └── lastUpdated: string
 ├── name: string
 ├── characteristic: array of objects
 |   ├── code: object
