@@ -1,7 +1,11 @@
 # React-FHIR Middleware
 
-### Populations
+## Populations
 
+#### API
+`/Group?actual=false`
+
+#### Structure After Middleware
 ```
 POPULATION: array of objects
 ├── id: string
@@ -23,8 +27,12 @@ POPULATION: array of objects
 └──         └── value: number
 ```
 
-### Huddles
+## Huddles
 
+#### API
+`/Group?actual=true`
+
+#### Structure After Middleware
 ```
 HUDDLE: array of objects
 ├── name: string
