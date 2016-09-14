@@ -54,12 +54,12 @@ HUDDLE_GROUP: array of objects
 
 #### Structure After Middleware
 ```
-RISK_ASSESSMENT: array of objects
+RISK_ASSESSMENT_GROUP: array of objects
 ├── id: string
 ├── name: string
 └── patients: array of objects
     ├── id: string
-    └── risks: array of objects
+    └── risks: array of object
         ├── date: string
         ├── value: number
         └── pie: string
