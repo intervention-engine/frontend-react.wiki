@@ -12,19 +12,19 @@ POPULATION: array of objects
 ├── meta: object
 |   └── lastUpdated: string
 ├── name: string
-├── characteristic: array of objects
-|   ├── code: object
-|       ├── coding: array of objects
-|           ├── code: string
-|           ├── system: string
-|           └── userSelected: boolean
-|   ├── exclude: boolean
-|   ├── valueBoolean: boolean
-|   └── valueRange: object
-|       ├── high: object
-|           └── value: number
-|       └── low: object
-└──         └── value: number
+└── characteristic: array of objects
+    ├── code: object
+        ├── coding: array of objects
+            ├── code: string
+            ├── system: string
+            └── userSelected: boolean
+    ├── exclude: boolean
+    ├── valueBoolean: boolean
+    └── valueRange: object
+        ├── high: object
+            └── value: number
+        └── low: object
+            └── value: number
 ```
 
 ## Huddles
@@ -34,14 +34,33 @@ POPULATION: array of objects
 
 #### Structure After Middleware
 ```
-HUDDLE: array of objects
+HUDDLE_GROUP: array of objects
+├── id: string
 ├── name: string
-├── dates: array of objects
-|   ├── datetime: string
-|   ├── practitioner: string
-|   └── patients: array of object
-|       ├── id: string
-|       └── reason: object
-|           ├── code: string
-└──         └── text: string
+└── dates: array of objects
+    ├── datetime: string
+    ├── practitioner: string
+    └── patients: array of object
+        ├── id: string
+        └── reason: object
+            ├── code: string
+            └── text: string
+```
+
+## Risk Assessments
+
+#### API
+`/RiskAssessment`
+
+#### Structure After Middleware
+```
+RISK_ASSESSMENT: array of objects
+├── id: string
+├── name: string
+└── patients: array of objects
+    ├── id: string
+    └── risks: array of objects
+        ├── date: string
+        ├── value: number
+        └── pie: string
 ```
