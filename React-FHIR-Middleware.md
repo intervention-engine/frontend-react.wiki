@@ -1,5 +1,22 @@
 # React-FHIR Middleware
 
+## Patients
+
+#### API
+`/Patient?` :
+
+* `_count=10` : number of patients per page
+* `_offset=0` : page offset
+* `_query=group&groupId=1234` : filter by huddle
+* `_query=group&groupId=huddle1234&groupId=pop5678` : filter by huddle and population
+* `_query=group&groupId=pop5678&groupId=pop9012` : filter by more than one population using intersection
+* `_query=group&groupId=pop5678,pop9012` : filter by more than one population using union
+* `_sort=name,birthdate` : sort options (primary and secondary)
+   * Sort options include `name`, `birthdate`, `gender`, `address`, `riskScore`, `notifications`
+
+#### Structure After Middleware
+_TODO_
+
 ## Populations
 
 #### API
