@@ -67,7 +67,12 @@ HUDDLE_GROUP: array of objects
 ## Risk Assessments
 
 #### API
-`/RiskAssessment`
+`/RiskAssessment?`:
+
+* `subject:Patient=id1` : filter by patient
+* `subject:Patient=id1,id2,id3: filter by multiple patients
+* `_tag=http://interventionengine.org/tags|MOST_RECENT` : filter by most recent risk
+* `method=http://interventionengine.org/risk-assessments|MultiFactor` : filter by risk method
 
 #### Structure After Middleware
 ```
