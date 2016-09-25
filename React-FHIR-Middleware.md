@@ -15,7 +15,15 @@
    * Sort options include `name`, `birthdate`, `gender`, `address`, `riskScore`, `notifications`
 
 #### Structure After Middleware
-_TODO_
+```
+PATIENTS: array of objects
+├── id: string
+├── gender: string
+├── birthDate: string
+└── name: array of objects
+    ├── family: string
+    └── given: string
+```
 
 ## Populations
 
