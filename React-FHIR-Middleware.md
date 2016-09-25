@@ -16,6 +16,9 @@
 
 #### Structure After Middleware
 ```
+META: object
+└── total: number
+
 PATIENTS: array of objects
 ├── id: string
 ├── gender: string
