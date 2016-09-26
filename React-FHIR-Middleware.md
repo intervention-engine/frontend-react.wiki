@@ -97,7 +97,12 @@ HUDDLE_GROUP: array of objects
 
 #### Structure After Middleware
 ```
-RISK_ASSESSMENT_GROUP: array of objects
+RISK_ASSESSMENT_TYPE: object
+├── id: string
+├── name: string
+└── method: string
+
+RISK_ASSESSMENT: array of objects
 ├── id: string
 ├── name: string
 └── patients: array of objects
