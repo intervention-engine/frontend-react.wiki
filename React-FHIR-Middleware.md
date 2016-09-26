@@ -17,15 +17,25 @@
 #### Structure After Middleware
 ```
 META: object
-└── total: number
+├── total: number
+└── link: array of objects
+    ├── relation: string
+    └── url: string
 
 PATIENTS: array of objects
 ├── id: string
+├── address: object
+    ├── street: string
+    ├── city: string
+    ├── state: string
+    └── postalCode: string
+├── age: number
 ├── gender: string
 ├── birthDate: string
 └── name: array of objects
     ├── family: string
-    └── given: string
+    ├── given: string
+    └── full: string
 ```
 
 ## Populations
