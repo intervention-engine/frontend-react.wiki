@@ -45,7 +45,7 @@ PATIENTS: array of objects
 
 #### Structure After Middleware
 ```
-POPULATION: array of objects
+POPULATIONS: array of objects
 ├── id: string
 ├── meta: object
 |   └── lastUpdated: string
