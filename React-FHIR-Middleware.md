@@ -76,6 +76,7 @@ HUDDLE_GROUP: array of objects
 ├── id: string
 ├── name: string
 └── dates: array of objects
+    ├── id: string
     ├── datetime: string
     ├── practitioner: string
     └── patients: array of object
