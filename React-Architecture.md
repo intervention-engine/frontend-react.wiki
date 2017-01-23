@@ -42,7 +42,7 @@ app/components/
 |       └── PatientViewRiskAsterChartDetails.js
 |   ├── PatientViewTimeline
 |       ├── PatientViewTimeline.js
-|       └── PatientViewTimelineItem.js
+|       └── PatientViewTimelineEvent.js
 ├── FilterBuilder
 |   ├── FilterBuilder.js
 |   ├── FilterBuilderCounts.js
