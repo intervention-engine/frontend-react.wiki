@@ -1,10 +1,24 @@
 # IE Middleware API
 
+## Care Teams
+
+`GET /api/care_teams`
+
+* Filter by provider_id parameter?
+
+`POST /api/care_teams`
+
+`GET /api/care_teams/:id`
+
+## Patients
+
+`GET /api/patients/:id/huddles`
+
 ## Huddles
 
 ### List Huddles
 
-`GET /api/huddles`
+`GET /api/care_teams/:id/huddles`
 
 #### Parameters
 
@@ -38,17 +52,13 @@
 
 ### Create Huddle
 
-`POST /api/huddles`
+`POST /api/care_teams/:id/huddles`
 
 #### Parameters
 
 | Name | Type | Description |
 |------|------|-------------|
-| `group_name` | string | |
-| `date` | date | |
-| `practitioner` | string | |
-| `patient` | string | |
-| `reason` | string | |
+| `date` | timestamp | |
 
 #### Response
 
@@ -70,9 +80,21 @@
 }
 ```
 
+### Delete Huddle
+
+`DELETE /api/huddles/:id`
+
+* Patient roster must be empty before delete
+
 ### Add Patient to Huddle
 
-`PUT /api/huddles/:huddle_id`
+`POST /api/huddles/:id`
+
+* Patient Reason resource
+
+### Remove Patient from huddle
+
+`DELETE /api/huddle/:id/patient_reason/:id`
 
 #### Parameters
 
