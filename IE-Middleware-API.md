@@ -187,7 +187,33 @@ _empty response_
       "middle_initial": null,
       "full": "Jacqueline Banks9849"
     },
-    "next_huddle_id": "576c9bbf8bd4a4bdc2ac2038"
+    "next_huddle_id": "576c9bbf8bd4a4bdc2ac2038",
+    "conditions": [
+      {
+        "name": "Liver Cancer",
+        "start_date": "2015-12-14",
+        "end_date": null
+      },
+      {
+        "name": "Bronchitis",
+        "start_date": "2012-05-30",
+        "end_date": "2012-06-12"
+      }
+    ],
+    "medications": [
+      {
+        "name": "Sorafenib Oral Tablet",
+        "start_date": "2010-04-01",
+        "end_date": null
+      }
+    ],
+    "encounters": [
+      {
+        "name": "Office Visit",
+        "start_date": "2016-01-22",
+        "end_date": "2016-01-22"
+      }
+    ]
   }
 }
 ```
