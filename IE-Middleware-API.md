@@ -1,5 +1,3 @@
-# IE Middleware API
-
 ## Care Teams
 
 ### List Care Teams
