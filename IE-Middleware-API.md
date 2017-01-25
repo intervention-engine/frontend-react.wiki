@@ -1,3 +1,15 @@
+# Intervention Engine API
+
+#### Table of Contents
+
+| Name | GET | POST | PUT | DELETE |
+|------|-----|------|-----|--------|
+| [Care Teams](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#care-teams) | [List Care Teams](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-care-teams), [Show Individual Care Team](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#show-individual-care-team) | [Create Care Team](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#create-care-team) | [Update Care Team](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#update-care-team) | [Delete Care Team](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#delete-care-team)
+| [Patients](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#patients) | [List Patients](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-patients), [Show Individual Patient](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#show-individual-patient), [List Printable Patient]
+| [Huddles](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#huddles) |
+| [Populations](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#populations) |
+| [Risk Assessments](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#risk-assessments) |
+
 ## Care Teams
 
 ### List Care Teams
@@ -218,9 +230,9 @@ _empty response_
 }
 ```
 
-### List Printable Patient List
+### List Printable Patient
 
-`GET `
+`GET /api/patients/print`
 
 ### Parameters
 
