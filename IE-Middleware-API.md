@@ -113,7 +113,7 @@ _empty response_
 | `care_team_id` | string | Filter by care team ID |
 | `population_ids` | string | Filter by one or more populations (comma delimited) |
 | `population_filter_method` | string | Population filter method (one of: `intersection`, `union`). Default: `intersection` |
-| `sort_by` | string | Sort by options (`name`, `birthdate`, `gender`, `address`, `riskScore`, `notifications`). Up to two sort values can be passed in, separated by commas. The first value will be the primary sort |
+| `sort_by` | string | Sort by options (`name`, `birthdate`, `gender`, `address`, `riskScore`, `notifications`). Up to two sort values can be passed in, separated by commas. The first value will be the primary sort. A `+` can be prepended to an option to sort ascending. A `-` can be prepended to an option to sort descending. (e.g., `sort_by=-name,age` would sort by name descending as primary and age ascending as secondary) |
 | `search_term` | string | Search term to filter patients by name |
 | `page` | number | The page to get, default: `1` |
 | `per_page` | number | How many records to fetch per page, default: `10` |
@@ -205,7 +205,7 @@ _empty response_
 | `care_team_id` | string | Filter by care team ID |
 | `population_ids` | string | Filter by one or more populations (comma delimited) |
 | `population_filter_method` | string | Population filter method (one of: `intersection`, `union`). Default: `intersection` |
-| `sort_by` | string | Sort by options (`name`, `birthdate`, `gender`, `address`, `riskScore`, `notifications`). Up to two sort values can be passed in, separated by commas. The first value will be the primary sort |
+| `sort_by` | string | Sort by options (`name`, `birthdate`, `gender`, `address`, `riskScore`, `notifications`). Up to two sort values can be passed in, separated by commas. The first value will be the primary sort. A `+` can be prepended to an option to sort ascending. A `-` can be prepended to an option to sort descending. (e.g., `sort_by=-name,age` would sort by name descending as primary and age ascending as secondary) |
 | `search_term` | string | Search term to filter patients by name |
 
 ### Response (HTTP 200)
