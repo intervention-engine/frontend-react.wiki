@@ -114,6 +114,7 @@ _empty response_
 | `population_ids` | string | Filter by one or more populations (comma delimited) |
 | `population_filter_method` | string | Population filter method (one of: `intersection`, `union`). Default: `intersection` |
 | `sort_by` | string | Sort by options (`name`, `birthdate`, `gender`, `address`, `riskScore`, `notifications`). Up to two sort values can be passed in, separated by commas. The first value will be the primary sort |
+| `search_term` | string | Search term to filter patients by name |
 | `page` | number | The page to get, default: `1` |
 | `per_page` | number | How many records to fetch per page, default: `10` |
 
@@ -130,9 +131,9 @@ _empty response_
         "state": "WY",
         "postal_code": "01409"
       },
-      "age": "",
-      "gender": "",
-      "birthDate": "",
+      "age": 34,
+      "gender": "female",
+      "birthDate": "1982-07-21",
       "name": {
         "family": "Banks9849",
         "given": "Jacqueline",
@@ -177,9 +178,9 @@ _empty response_
       "state": "WY",
       "postal_code": "01409"
     },
-    "age": "",
-    "gender": "",
-    "birthDate": "",
+    "age": "34",
+    "gender": "female",
+    "birthDate": "1982-07-21",
     "name": {
       "family": "Banks9849",
       "given": "Jacqueline",
@@ -188,6 +189,50 @@ _empty response_
     },
     "next_huddle_id": "576c9bbf8bd4a4bdc2ac2038"
   }
+}
+```
+
+### List Printable Patient List
+
+`GET `
+
+### Parameters
+
+| Name | Type | Description |
+|------|------|-------------|
+| `risk_assessment_group_id` | string | Filter by risk assessment group ID |
+| `huddle_id` | string | Filter by huddle ID |
+| `care_team_id` | string | Filter by care team ID |
+| `population_ids` | string | Filter by one or more populations (comma delimited) |
+| `population_filter_method` | string | Population filter method (one of: `intersection`, `union`). Default: `intersection` |
+| `sort_by` | string | Sort by options (`name`, `birthdate`, `gender`, `address`, `riskScore`, `notifications`). Up to two sort values can be passed in, separated by commas. The first value will be the primary sort |
+| `search_term` | string | Search term to filter patients by name |
+
+### Response (HTTP 200)
+
+```json
+{
+  "patients": [
+    {
+      "id": "576c9bcc8bd4d4bdc2ac42b5",
+      "age": 34,
+      "gender": "female",
+      "name": "Jacqueline Banks9849",
+      "next_huddle": {
+        "id": "576c9bce8bd4d4bdc2ac47c7",
+        "reason": "Risk Score Warrants Discussion",
+        "reason_type": "RISK_SCORE",
+        "reviewed": true,
+        "reviewed_at": "2017-01-06T11:20:00Z"
+      },
+      "recent_risk_assessment": {
+        "id": "576c9bcf8bd4d4bdc2ac481c",
+        "risk_assessment_group_id": "576c9bcc8bd4d4bdc2ac429d",
+        "date": "2016-01-01",
+        "value": 3
+      }
+    }
+  ]
 }
 ```
 
@@ -553,3 +598,4 @@ _empty response_
   }
 }
 ```
+
