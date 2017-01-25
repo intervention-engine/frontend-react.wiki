@@ -14,14 +14,16 @@
 #### Response (HTTP 200)
 
 ```json
-[
-  {
-    "id": "576c9bbf8bd4d4bdc2ac4189",
-    "name": "Care Team A",
-    "leader": "Jane Doe, MD",
-    "created_at": "2017-01-06T00:00:00Z"
-  }
-]
+{
+  "care_teams": [
+    {
+      "id": "576c9bbf8bd4d4bdc2ac4189",
+      "name": "Care Team A",
+      "leader": "Jane Doe, MD",
+      "created_at": "2017-01-06T00:00:00Z"
+    }
+  ]
+}
 ```
 
 ### Create Care Team
@@ -39,10 +41,12 @@
 
 ```json
 {
-  "id": "576c9bbf8bd4d4bdc2ac4189",
-  "name": "Care Team A",
-  "leader": "Jane Doe, MD",
-  "created_at": "2017-01-06T00:00:00Z"
+  "care_team": {
+    "id": "576c9bbf8bd4d4bdc2ac4189",
+    "name": "Care Team A",
+    "leader": "Jane Doe, MD",
+    "created_at": "2017-01-06T00:00:00Z"
+  }
 }
 ```
 
@@ -54,10 +58,12 @@
 
 ```json
 {
-  "id": "576c9bbf8bd4d4bdc2ac4189",
-  "name": "Care Team A",
-  "leader": "Jane Doe, MD",
-  "created_at": "2017-01-06T00:00:00Z"
+  "care_team": {
+    "id": "576c9bbf8bd4d4bdc2ac4189",
+    "name": "Care Team A",
+    "leader": "Jane Doe, MD",
+    "created_at": "2017-01-06T00:00:00Z"
+  }
 }
 ```
 
@@ -76,10 +82,12 @@
 
 ```json
 {
-  "id": "576c9bbf8bd4d4bdc2ac4189",
-  "name": "Care Team A",
-  "created_at": "2017-01-06T00:00:00Z",
-  "leader": "John Doe, MD"
+  "care_team": {
+    "id": "576c9bbf8bd4d4bdc2ac4189",
+    "name": "Care Team A",
+    "created_at": "2017-01-06T00:00:00Z",
+    "leader": "John Doe, MD"
+  }
 }
 ```
 
@@ -87,7 +95,7 @@
 
 `DELETE /api/care_team/:id`
 
-### Response (HTTP 204)
+#### Response (HTTP 204)
 
 _empty response_
 
@@ -106,12 +114,62 @@ _empty response_
 | `population_ids` | string | Filter by one or more populations (comma delimited) |
 | `population_filter_method` | string | Population filter method (one of: `intersection`, `union`). Default: `intersection` |
 | `sort_by` | string | Sort by options (`name`, `birthdate`, `gender`, `address`, `riskScore`, `notifications`). Up to two sort values can be passed in, separated by commas. The first value will be the primary sort |
+| `page` | number | The page to get, default: `1` |
+| `per_page` | number | How many records to fetch per page, default: `10` |
 
 #### Response (HTTP 200)
 
 ```json
-[
-  {
+{
+  "patients": [
+    {
+      "id": "576c9bcc8bd4d4bdc2ac42b5",
+      "address": {
+        "street": ["4691 7th Way"],
+        "city": "Loyalton",
+        "state": "WY",
+        "postal_code": "01409"
+      },
+      "age": "",
+      "gender": "",
+      "birthDate": "",
+      "name": {
+        "family": "Banks9849",
+        "given": "Jacqueline",
+        "middle_initial": null,
+        "full": "Jacqueline Banks9849"
+      },
+      "next_huddle_id": "576c9bbf8bd4a4bdc2ac2038",
+      "recent_risk_assessments": [
+        {
+          "id": "576c9bcf8bd4d4bdc2ac481c",
+          "risk_assessment_group_id": "576c9bcc8bd4d4bdc2ac429d",
+          "date": "2016-01-01",
+          "value": 3
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "current_page": 1,
+    "next_page": 2,
+    "prev_page": null,
+    "total_pages": 9,
+    "total_count": 86,
+    "offset": 0
+  }
+}
+```
+
+### Show Individual Patient
+
+`GET /api/patients/:id`
+
+#### Response (HTTP 200)
+
+```json
+{
+  "patient": {
     "id": "576c9bcc8bd4d4bdc2ac42b5",
     "address": {
       "street": ["4691 7th Way"],
@@ -130,34 +188,6 @@ _empty response_
     },
     "next_huddle_id": "576c9bbf8bd4a4bdc2ac2038"
   }
-]
-```
-
-### Show Individual Patient
-
-`GET /api/patients/:id`
-
-#### Response (HTTP 200)
-
-```json
-{
-  "id": "576c9bcc8bd4d4bdc2ac42b5",
-  "address": {
-    "street": ["4691 7th Way"],
-    "city": "Loyalton",
-    "state": "WY",
-    "postal_code": "01409"
-  },
-  "age": "",
-  "gender": "",
-  "birthDate": "",
-  "name": {
-    "family": "Banks9849",
-    "given": "Jacqueline",
-    "middle_initial": null,
-    "full": "Jacqueline Banks9849"
-  },
-  "next_huddle_id": "576c9bbf8bd4a4bdc2ac2038"
 }
 ```
 
@@ -177,22 +207,24 @@ _empty response_
 #### Response (HTTP 200)
 
 ```json
-[
-  {
-    "id": "576c9bbf8bd4d4bdc2ac4189",
-    "date": "2017-01-06",
-    "care_team_id": "576c9bcc8bd4d4bdc2ac42b5",
-    "patients": [
-      {
-        "id": "576c9bce8bd4d4bdc2ac47c7",
-        "reason": "Risk Score Warrants Discussion",
-        "reason_type": "RISK_SCORE",
-        "reviewed": true,
-        "reviewed_at": "2017-01-06T11:20:00Z"
-      }
-    ]
-  }
-]
+{
+  "huddles": [
+    {
+      "id": "576c9bbf8bd4d4bdc2ac4189",
+      "date": "2017-01-06",
+      "care_team_id": "576c9bcc8bd4d4bdc2ac42b5",
+      "patients": [
+        {
+          "id": "576c9bce8bd4d4bdc2ac47c7",
+          "reason": "Risk Score Warrants Discussion",
+          "reason_type": "RISK_SCORE",
+          "reviewed": true,
+          "reviewed_at": "2017-01-06T11:20:00Z"
+        }
+      ]
+    }
+  ]
+}
 ```
 
 ### Add Patient to Huddle
@@ -214,18 +246,20 @@ If a huddle on the given date does not exist for the care team it will be create
 
 ```json
 {
-  "id": "5805a1298bd4d4495e38af3c",
-  "date": "2017-01-07",
-  "care_team_id": "576c9bcc8bd4d4bdc2ac42b5",
-  "patients": [
-    {
-      "id": "576c9bce8bd4d4bdc2ac470b",
-      "reason": "My reason",
-      "reason_type": "MANUAL_ADDITION",
-      "reviewed": false,
-      "reviewed_at": null
-    }
-  ]
+  "huddle": {
+    "id": "5805a1298bd4d4495e38af3c",
+    "date": "2017-01-07",
+    "care_team_id": "576c9bcc8bd4d4bdc2ac42b5",
+    "patients": [
+      {
+        "id": "576c9bce8bd4d4bdc2ac470b",
+        "reason": "My reason",
+        "reason_type": "MANUAL_ADDITION",
+        "reviewed": false,
+        "reviewed_at": null
+      }
+    ]
+  }
 }
 ```
 
@@ -241,28 +275,281 @@ If the patient being removed is the last patient in the huddle, then the huddle 
 
 ```json
 {
-  "id": "5805a1298bd4d4495e38af3c",
-  "date": "2017-01-07",
-  "care_team_id": "576c9bcc8bd4d4bdc2ac42b5",
-  "patients": [
-    {
-      "id": "576c9bce8bd4d4bdc2ac470b",
-      "reason": "My reason",
-      "reason_type": "MANUAL_ADDITION",
-      "reviewed": false,
-      "reviewed_at": null
-    },
-    {
-      "id": "576c9bcc8bd4d4bdc2ac4235",
-      "reason": "My other reason",
-      "reason_type": "MANUAL_ADDITION",
-      "reviewed": false,
-      "reviewed_at": null
-    }
-  ]
+  "huddle": {
+    "id": "5805a1298bd4d4495e38af3c",
+    "date": "2017-01-07",
+    "care_team_id": "576c9bcc8bd4d4bdc2ac42b5",
+    "patients": [
+      {
+        "id": "576c9bce8bd4d4bdc2ac470b",
+        "reason": "My reason",
+        "reason_type": "MANUAL_ADDITION",
+        "reviewed": false,
+        "reviewed_at": null
+      },
+      {
+        "id": "576c9bcc8bd4d4bdc2ac4235",
+        "reason": "My other reason",
+        "reason_type": "MANUAL_ADDITION",
+        "reviewed": false,
+        "reviewed_at": null
+      }
+    ]
+  }
 }
 ```
 
 #### Response (HTTP 204) - patient was the last patient in the huddle
 
 _empty response_
+
+## Populations
+
+### List Populations
+
+`GET /api/populations`
+
+#### Response (HTTP 200)
+
+```json
+{
+  "populations": [
+    {
+      "id": "2805a12a8bd4d4d95e38a43c",
+      "name": "Age 65 and under"
+    }
+  ]
+}
+```
+
+### Show Individual Population
+
+`GET /api/populations/:id`
+
+#### Response (HTTP 200)
+
+```json
+{
+  "population": {
+    "id": "2805a12a8bd4d4d95e38a43c",
+    "name": "Age 65 and under",
+    "filters": [
+      {
+        "filter_type": "age",
+        "time_unit": "years",
+        "comparator": "between",
+        "range": {
+          "low": 0,
+          "high": 65
+        }
+      },
+      {
+        "filter_type": "gender",
+        "value": "male"
+      },
+      {
+        "filter_type": "condition",
+        "codes": [
+          {
+            "system": "IDC-9",
+            "code": "427.31"
+          }
+        ]
+      },
+      {
+        "filter_type": "encounter",
+        "codes": [
+          {
+            "system": "IDC-9",
+            "code": "427.31"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+### Create Population
+
+`POST /api/populations`
+
+#### Parameters
+
+| Name | Type | Description |
+|------|------|-------------|
+| `name` | string | The population name |
+| `filters` | string | JSON encoded filter representation |
+
+#### Response (HTTP 201)
+
+```json
+{
+  "population": {
+    "id": "2805a12a8bd4d4d95e38a43c",
+    "name": "Age 65 and under",
+    "filters": [
+      {
+        "filter_type": "age",
+        "time_unit": "years",
+        "comparator": "between",
+        "range": {
+          "low": 0,
+          "high": 65
+        }
+      }
+    ]
+  }
+}
+```
+
+### Update Population
+
+`PUT /api/populations/:id`
+
+#### Parameters
+
+| Name | Type | Description |
+|------|------|-------------|
+| `name` | string | The population name |
+| `filters` | string | JSON encoded filter representation |
+
+#### Response (HTTP 200)
+
+```json
+{
+  "population": {
+    "id": "2805a12a8bd4d4d95e38a43c",
+    "name": "Age 70 and under",
+    "filters": [
+      {
+        "filter_type": "age",
+        "time_unit": "years",
+        "comparator": "between",
+        "range": {
+          "low": 0,
+          "high": 70
+        }
+      }
+    ]
+  }
+}
+```
+
+### Delete Population
+
+`DELETE /api/populations/:id`
+
+#### Response (HTTP 204)
+
+_empty response_
+
+### Get Filter Builder Counts
+
+`POST /api/filter_builder_counts`
+
+#### Parameters
+
+| Name | Type | Description |
+|------|------|-------------|
+| `filters` | string | JSON encoded filter representation |
+
+#### Response (HTTP 200)
+
+```json
+{
+  "conditions": 61,
+  "encounters": 99,
+  "patients": 33
+}
+```
+
+## Risk Assessments
+
+### List Risk Assessment Groups
+
+`GET /api/risk_assessment_groups`
+
+#### Response (HTTP 200)
+
+```json
+{
+  "risk_assessments_groups": [
+    {
+      "id": "576c9bcc8bd4d4bdc2ac4316",
+      "name": "Catastrophic Health Event"
+    },
+    {
+      "id": "576c9bcf8bd4d4bdc2ac4a1f",
+      "name": "Stroke"
+    }
+  ]
+}
+```
+
+### List Risk Assessments
+
+`GET /api/patients/:id/risk_assessments`
+
+#### Parameters
+
+| Name | Type | Description |
+|------|------|-------------|
+| `risk_assessment_group_id` | string | Filter by the risk assessment group ID |
+| `start_date` | date | _Optional._ Returns risk assessments that occured at or after this date |
+| `end_date` | date | _Optional._ Returns risk assessments that occured at or before this date |
+
+#### Response (HTTP 200)
+
+```json
+{
+  "risk_assessments": [
+    {
+      "id": "576c9bcf8bd4d4bdc2ac481c",
+      "risk_assessment_group_id": "576c9bcc8bd4d4bdc2ac429d",
+      "date": "2016-01-01",
+      "value": 3
+    }
+  ]
+}
+```
+
+### List PIE Chart Slices for Risk Assessment
+
+`GET /api/risk_assessments/:id/pie`
+
+#### Response (HTTP 200)
+
+```json
+{
+  "pie": {
+    "risk_assessment_id": "576c9bcf8bd4d4bdc2ac481c",
+    "slices": [
+      {
+        "name": "Clinical Risk",
+        "weight": 25,
+        "value": 1,
+        "max_value": 4
+      },
+      {
+        "name": "Functional and Environmental Risk",
+        "weight": 25,
+        "value": 1,
+        "max_value": 4
+      },
+      {
+        "name": "Psychosocial and Mental Health Risk",
+        "weight": 25,
+        "value": 2,
+        "max_value": 4
+      },
+      {
+        "name": "Utilization Risk",
+        "weight": 25,
+        "value": 1,
+        "max_value": 4
+      }
+    ]
+  }
+}
+```
