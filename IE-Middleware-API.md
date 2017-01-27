@@ -666,3 +666,28 @@ _empty response_
 }
 ```
 
+### Bulk Update Risk Assessments
+
+`POST /api/patients/risk_events`
+
+#### Parameters
+
+| Name | Type | Description |
+|------|------|-------------|
+| `scores` | string | A JSON array of PatientRisk scores |
+
+PatientRisk
+
+| Name | Type | Description |
+|------|------|-------------|
+| `patient_id` | string | Patient ID |
+| `value` | number | Patient risk score |
+| `pie_segments| array | JSON array of PieSegment objects |
+| `datetime` | time | When score was calculated |
+
+PieSegment
+
+| Name | Type | Description |
+|------|------|-------------|
+| `category` | number | Name of the segment |
+| `value` | time | Risk score for this segement |
