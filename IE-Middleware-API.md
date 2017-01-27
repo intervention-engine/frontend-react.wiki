@@ -682,7 +682,7 @@ PatientRisk
 |------|------|-------------|
 | `patient_id` | string | Patient ID |
 | `value` | number | Patient risk score |
-| `pie_segments| array | JSON array of PieSegment objects |
+| `pie_segments` | array | JSON array of PieSegment objects |
 | `datetime` | time | When score was calculated |
 
 PieSegment
