@@ -210,7 +210,7 @@ _empty response_
       {
         "name": "Bronchitis",
         "start_date": "2012-05-30",
-        "end_date": "2012-06-12"
+        "end_date": null
       }
     ],
     "active_medications": [
@@ -219,7 +219,12 @@ _empty response_
         "start_date": "2010-04-01",
         "end_date": null
       }
-    ]
+    ],
+    "active_allergies": [
+      {
+        "name": "Peanut"
+        "start_date": "1987-01-01",
+        "end_date": null
   }
 }
 ```
