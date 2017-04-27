@@ -222,9 +222,11 @@ _empty response_
     ],
     "active_allergies": [
       {
-        "name": "Peanut"
+        "name": "Peanut",
         "start_date": "1987-01-01",
         "end_date": null
+      }
+    ]
   }
 }
 ```
