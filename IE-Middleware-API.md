@@ -691,4 +691,34 @@ PieSegment
 | Name | Type | Description |
 |------|------|-------------|
 | `category` | number | Name of the segment |
-| `value` | time | Risk score for this segement |
+| `value` | time | Risk score for this segment |
+
+
+## Events
+
+### List Events
+
+`GET /api/patients/:id/events`
+
+#### Parameters
+
+| Name | Type | Description |
+|------|------|-------------|
+| `type` | string | Filters results by event type (medication, condition, encounter, etc) |
+| `datetime` | string | Filters results by datetime |
+
+#### Response (HTTP 200)
+
+```json
+{
+  "event": [
+    {
+      "id": "576c9bbf8bd4d4bdc2ac4189",
+      "type": "medication",
+      "datetime": "2015-07-06T00:00:00Z",
+      "displayName": "Sorafenib Oral Tablet",
+      "created_at": "2017-01-06T00:00:00Z"
+    }
+  ]
+}
+```
