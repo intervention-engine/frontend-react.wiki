@@ -8,7 +8,7 @@
 | [Patients](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#patients) | * [List Patients](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-patients)<br> * [Show Individual Patient](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#show-individual-patient)<br> * [List Printable Patients](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-printable-patients) |
 | [Huddles](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#huddles) | * [List Huddles](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-huddles) | * [Add Patient to Huddle](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#add-patient-to-huddle) | | * [Remove Patient from Huddle](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#remove-patient-from-huddle) |
 | [Populations](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#populations) | * [List Populations](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-populations)<br>* [Show Individual Population](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#show-individual-population) | * [Create Population](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#create-population)<br> * [Get Filter Builder Counts](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#get-filter-builder-counts) | * [Update Population](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#update-population) | * [Delete Population](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#delete-population) |
-| [Risk Assessments](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#risk-assessments) | * [List Risk Assessment Groups](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-risk-assessment-groups)<br> * [List Risk Assessments](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-risk-assessments)<br> * [List Risk Assessment Events](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-risk-assessment-events)<br> * [List Risk Assessment Breakdown](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-risk-assessment-breakdown)<br>| * [Bulk Update Risk Assessments](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#bulk-update-risk-assessments)|
+| [Risk Assessments](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#risk-assessments) | * [List Risk Services](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-risk-services)<br> * [List Risk Assessments](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-risk-assessments)<br> * [List Risk Assessment Events](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-risk-assessment-events)<br> * [List Risk Assessment Breakdown](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-risk-assessment-breakdown)<br>| * [Bulk Update Risk Assessments](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#bulk-update-risk-assessments)|
 
 ## Care Teams
 
@@ -549,15 +549,15 @@ _empty response_
 
 ## Risk Assessments
 
-### List Risk Assessment Groups
+### List Risk Service
 
-`GET /api/risk_assessment_groups`
+`GET /api/risk_services`
 
 #### Response (HTTP 200)
 
 ```json
 {
-  "risk_assessments_groups": [
+  "risk_services": [
     {
       "id": "576c9bcc8bd4d4bdc2ac4316",
       "name": "Catastrophic Health Event"
@@ -578,9 +578,9 @@ _empty response_
 
 | Name | Type | Description |
 |------|------|-------------|
-| `risk_assessment_group_id` | string | Filter by the risk assessment group ID |
-| `start_date` | date | _Optional._ Returns risk assessments that occured at or after this date |
-| `end_date` | date | _Optional._ Returns risk assessments that occured at or before this date |
+| `risk_service_id` | string | Filter by the risk service ID |
+| `start_date` | date | _Optional._ Returns risk assessments that occurred at or after this date |
+| `end_date` | date | _Optional._ Returns risk assessments that occurred at or before this date |
 
 #### Response (HTTP 200)
 
@@ -589,7 +589,7 @@ _empty response_
   "risk_assessments": [
     {
       "id": "576c9bcf8bd4d4bdc2ac481c",
-      "risk_assessment_group_id": "576c9bcc8bd4d4bdc2ac429d",
+      "risk_service_id": "576c9bcc8bd4d4bdc2ac429d",
       "date": "2016-01-01",
       "value": 3
     }
@@ -605,7 +605,7 @@ _empty response_
 
 | Name | Type | Description |
 |------|------|-------------|
-| `risk_assessment_group_id` | string | Filter by the risk assessment group ID |
+| `risk_service_id` | string | Filter by the risk assessment group ID |
 | `start_date` | date | _Optional._ Returns risk assessments that occured at or after this date |
 | `end_date` | date | _Optional._ Returns risk assessments that occured at or before this date |
 
@@ -616,7 +616,7 @@ _empty response_
   "risk_assessment_events": [
     {
       "id": "576c9bcf8bd4d4bdc2ac481c",
-      "risk_assessment_group_id": "576c9bcc8bd4d4bdc2ac429d",
+      "risk_service_id": "576c9bcc8bd4d4bdc2ac429d",
       "date": "2016-01-01",
       "value_old": 2,
       "value_new": 3,
