@@ -598,35 +598,6 @@ _empty response_
 }
 ```
 
-### List Risk Assessment Events
-
-`GET /api/patients/:id/risk_assessment_events`
-
-#### Parameters
-
-| Name | Type | Description |
-|------|------|-------------|
-| `risk_service_id` | string | Filter by the risk assessment group ID |
-| `start_date` | date | _Optional._ Returns risk assessments that occured at or after this date |
-| `end_date` | date | _Optional._ Returns risk assessments that occured at or before this date |
-
-#### Response
-
-```json
-{
-  "risk_assessment_events": [
-    {
-      "id": "576c9bcf8bd4d4bdc2ac481c",
-      "risk_service_id": "576c9bcc8bd4d4bdc2ac429d",
-      "date": "2016-01-01",
-      "value_old": 2,
-      "value_new": 3,
-      "risk_category": "Clinical Risk"
-    }
-  ]
-}
-```
-
 ### List Risk Assessment Breakdown
 
 `GET /api/risk_assessments/:id/breakdown`
@@ -720,6 +691,7 @@ PieSegment
       "display_name": "Sorafenib Oral Tablet",
       "old_value": null,
       "new_value": null,
+      "risk_category": null,
       "created_at": "2017-01-06T00:00:00Z"
     }
   ]
