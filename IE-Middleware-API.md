@@ -549,7 +549,7 @@ _empty response_
 
 ## Risk Assessments
 
-### List Risk Service
+### List Risk Services
 
 `GET /api/risk_services`
 
