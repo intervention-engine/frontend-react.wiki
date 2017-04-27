@@ -8,7 +8,8 @@
 | [Patients](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#patients) | * [List Patients](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-patients)<br> * [Show Individual Patient](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#show-individual-patient)<br> * [List Printable Patients](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-printable-patients) |
 | [Huddles](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#huddles) | * [List Huddles](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-huddles) | * [Add Patient to Huddle](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#add-patient-to-huddle) | | * [Remove Patient from Huddle](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#remove-patient-from-huddle) |
 | [Populations](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#populations) | * [List Populations](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-populations)<br>* [Show Individual Population](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#show-individual-population) | * [Create Population](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#create-population)<br> * [Get Filter Builder Counts](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#get-filter-builder-counts) | * [Update Population](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#update-population) | * [Delete Population](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#delete-population) |
-| [Risk Assessments](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#risk-assessments) | * [List Risk Services](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-risk-services)<br> * [List Risk Assessments](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-risk-assessments)<br> * [List Risk Assessment Events](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-risk-assessment-events)<br> * [List Risk Assessment Breakdown](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-risk-assessment-breakdown)<br>| * [Bulk Update Risk Assessments](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#bulk-update-risk-assessments)|
+| [Risk Assessments](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#risk-assessments) | * [List Risk Services](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-risk-services)<br> * [List Risk Assessments](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-risk-assessments)<br> * [List Risk Assessment Events](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-risk-assessment-events)<br> * [List Risk Assessment Breakdown](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#list-risk-assessment-breakdown)<br>| * [Bulk Update Risk Assessments](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#bulk-update-risk-assessments) |
+| [Events](https://github.com/intervention-engine/frontend-react/wiki/IE-Middleware-API#events) | * [List Events](https://github.com/intervention-engin/frontend-react/wiki/IE-Middleware-API#list-events)<br> |
 
 ## Care Teams
 
@@ -200,7 +201,7 @@ _empty response_
       "full": "Jacqueline Banks9849"
     },
     "next_huddle_id": "576c9bbf8bd4a4bdc2ac2038",
-    "conditions": [
+    "active_conditions": [
       {
         "name": "Liver Cancer",
         "start_date": "2015-12-14",
@@ -212,18 +213,11 @@ _empty response_
         "end_date": "2012-06-12"
       }
     ],
-    "medications": [
+    "active_medications": [
       {
         "name": "Sorafenib Oral Tablet",
         "start_date": "2010-04-01",
         "end_date": null
-      }
-    ],
-    "encounters": [
-      {
-        "name": "Office Visit",
-        "start_date": "2016-01-22",
-        "end_date": "2016-01-22"
       }
     ]
   }
