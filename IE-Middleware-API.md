@@ -704,6 +704,7 @@ PieSegment
 
 | Name | Type | Description |
 |------|------|-------------|
+| `risk_service_id` | string | Required parameter |
 | `type` | string | Filters results by event type (medication, condition, encounter, etc) |
 | `datetime` | string | Filters results by datetime |
 
@@ -716,7 +717,9 @@ PieSegment
       "id": "576c9bbf8bd4d4bdc2ac4189",
       "type": "medication",
       "datetime": "2015-07-06T00:00:00Z",
-      "displayName": "Sorafenib Oral Tablet",
+      "display_name": "Sorafenib Oral Tablet",
+      "old_value": null,
+      "new_value": null,
       "created_at": "2017-01-06T00:00:00Z"
     }
   ]
