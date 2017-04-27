@@ -675,7 +675,7 @@ PieSegment
 
 | Name | Type | Description |
 |------|------|-------------|
-| `risk_service_id` | string | Required parameter |
+| `risk_service_id` | string | Risk service id (required) |
 | `type` | string | Filters results by event type (medication, condition, encounter, etc) |
 | `datetime` | string | Filters results by datetime |
 
