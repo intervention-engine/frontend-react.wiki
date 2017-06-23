@@ -557,18 +557,16 @@ _empty response_
 #### Response (HTTP 200)
 
 ```json
-{
-  "risk_services": [
+[
     {
-      "id": "576c9bcc8bd4d4bdc2ac4316",
+      "id": "MultiFactor",
       "name": "Catastrophic Health Event"
     },
     {
-      "id": "576c9bcf8bd4d4bdc2ac4a1f",
-      "name": "Stroke"
+      "id": "Stroke",
+      "name": "Ischemic Stroke Risk"
     }
-  ]
-}
+]
 ```
 
 ### List Risk Assessments
