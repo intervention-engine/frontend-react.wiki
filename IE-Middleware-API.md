@@ -636,33 +636,6 @@ _empty response_
 }
 ```
 
-### Bulk Update Risk Assessments
-
-`POST /api/patients/risk_events`
-
-#### Parameters
-
-| Name | Type | Description |
-|------|------|-------------|
-| `scores` | string | A JSON array of PatientRisk scores |
-
-PatientRisk
-
-| Name | Type | Description |
-|------|------|-------------|
-| `patient_id` | string | Patient ID |
-| `value` | number | Patient risk score |
-| `pie_segments` | array | JSON array of PieSegment objects |
-| `datetime` | time | When score was calculated |
-
-PieSegment
-
-| Name | Type | Description |
-|------|------|-------------|
-| `category` | number | Name of the segment |
-| `value` | time | Risk score for this segment |
-
-
 ## Events
 
 ### List Events
@@ -689,9 +662,37 @@ PieSegment
       "display_name": "Sorafenib Oral Tablet",
       "old_value": null,
       "new_value": null,
-      "risk_category": null,
       "created_at": "2017-01-06T00:00:00Z"
     }
   ]
 }
 ```
+
+### Bulk Update Risk Assessments
+
+CURRENTLY OUT OF SCOPE
+
+`POST /api/patients/risk_events`
+
+#### Parameters
+
+| Name | Type | Description |
+|------|------|-------------|
+| `scores` | string | A JSON array of PatientRisk scores |
+
+PatientRisk
+
+| Name | Type | Description |
+|------|------|-------------|
+| `patient_id` | string | Patient ID |
+| `value` | number | Patient risk score |
+| `pie_segments` | array | JSON array of PieSegment objects |
+| `datetime` | time | When score was calculated |
+
+PieSegment
+
+| Name | Type | Description |
+|------|------|-------------|
+| `category` | number | Name of the segment |
+| `value` | time | Risk score for this segment |
+
