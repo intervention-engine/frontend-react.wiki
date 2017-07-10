@@ -603,10 +603,7 @@ _empty response_
 #### Response (HTTP 200)
 
 ```json
-{
-  "breakdown": {
-    "risk_assessment_id": "576c9bcf8bd4d4bdc2ac481c",
-    "categories": [
+[
       {
         "name": "Clinical Risk",
         "weight": 25,
@@ -631,9 +628,7 @@ _empty response_
         "value": 1,
         "max_value": 4
       }
-    ]
-  }
-}
+]
 ```
 
 ## Events
