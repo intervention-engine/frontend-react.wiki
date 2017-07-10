@@ -654,7 +654,7 @@ _empty response_
 
 ```json
 {
-  "event": [
+  "events": [
     {
       "id": "576c9bbf8bd4d4bdc2ac4189",
       "type": "medication",
