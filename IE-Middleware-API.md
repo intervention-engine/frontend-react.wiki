@@ -666,7 +666,7 @@ _empty response_
     {
       "id": "576c9bbf8bd4d4bdc2ac4189",
       "type": "risk_change",
-      "display_name": "Sorafenib Oral Tablet",
+      "display_name": "Catastrophic Health Event",
       "datetime": "2015-07-06T00:00:00Z",
       "old_value": 3,
       "new_value": 2,
