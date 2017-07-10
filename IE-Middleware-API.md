@@ -659,7 +659,7 @@ _empty response_
       "id": "576c9bbf8bd4d4bdc2ac4189",
       "type": "medication",
       "display_name": "Sorafenib Oral Tablet",
-      "start_date": 2015-07-06T00:00:00Z,
+      "start_date": "2015-07-06T00:00:00Z",
       "end_date": null,
       "created_at": "2017-01-06T00:00:00Z"
     },
