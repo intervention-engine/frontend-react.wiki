@@ -647,7 +647,7 @@ _empty response_
 | Name | Type | Description |
 |------|------|-------------|
 | `risk_service_id` | string | Risk service id (required) |
-| `type` | string | Filters results by event type (medication, condition, encounter, etc) |
+| `type` | string | Filters results by event type (medication, condition, encounter, procedures, immunizations, and risk change) |
 | `datetime` | string | Filters results by datetime |
 
 #### Response (HTTP 200)
