@@ -154,14 +154,12 @@ _empty response_
         "full": "Jacqueline Banks9849"
       },
       "next_huddle_id": "576c9bbf8bd4a4bdc2ac2038",
-      "recent_risk_assessments": [
-        {
-          "id": "576c9bcf8bd4d4bdc2ac481c",
-          "risk_assessment_group_id": "576c9bcc8bd4d4bdc2ac429d",
-          "date": "2016-01-01",
-          "value": 3
-        }
-      ]
+      "recent_risk_assessment": {
+        "id": "576c9bcf8bd4d4bdc2ac481c",
+        "risk_assessment_group_id": "576c9bcc8bd4d4bdc2ac429d",
+        "date": "2016-01-01",
+        "value": 3
+      }
     }
   ],
   "meta": {
