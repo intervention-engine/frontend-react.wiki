@@ -135,7 +135,7 @@ _empty response_
 
 ```json
 {
-  "patients": [
+  [
     {
       "id": "576c9bcc8bd4d4bdc2ac42b5",
       "address": {
@@ -146,7 +146,7 @@ _empty response_
       },
       "age": 34,
       "gender": "female",
-      "birthDate": "1982-07-21",
+      "birth_date": "1982-07-21",
       "name": {
         "family": "Banks9849",
         "given": "Jacqueline",
@@ -162,14 +162,6 @@ _empty response_
       }
     }
   ],
-  "meta": {
-    "current_page": 1,
-    "next_page": 2,
-    "prev_page": null,
-    "total_pages": 9,
-    "total_count": 86,
-    "offset": 0
-  }
 }
 ```
 
@@ -181,7 +173,7 @@ _empty response_
 
 ```json
 {
-  "patient": {
+  {
     "id": "576c9bcc8bd4d4bdc2ac42b5",
     "address": {
       "street": ["4691 7th Way"],
@@ -191,7 +183,7 @@ _empty response_
     },
     "age": "34",
     "gender": "female",
-    "birthDate": "1982-07-21",
+    "birth_date": "1982-07-21",
     "name": {
       "family": "Banks9849",
       "given": "Jacqueline",
