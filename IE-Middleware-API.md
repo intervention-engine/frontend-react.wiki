@@ -161,7 +161,7 @@ _empty response_
         "value": 3
       }
     }
-  ],
+  ]
 }
 ```
 
@@ -567,7 +567,7 @@ _empty response_
 
 | Name | Type | Description |
 |------|------|-------------|
-| `risk_service_id` | string | Filter by the risk service ID |
+| `risk_service_id` | string | Filter by the risk service ID, required |
 | `start_date` | date | _Optional._ Returns risk assessments that occurred at or after this date |
 | `end_date` | date | _Optional._ Returns risk assessments that occurred at or before this date |
 
