@@ -646,7 +646,7 @@ _empty response_
   "events": [
     {
       "id": "576c9bbf8bd4d4bdc2ac4189",
-      "type": "medication",
+      "type": "medication-start",
       "display_name": "Sorafenib Oral Tablet",
       "datetime": "2015-07-06T00:00:00Z",
       "start_date": "2015-07-06T00:00:00Z",
