@@ -631,41 +631,29 @@ _empty response_
 
 | Name | Type | Description |
 |------|------|-------------|
-| `risk_service_id` | string | Risk service id (required) |
-| `type` | string | Filters results by event type (medication, condition, encounter, procedures, immunizations, and risk change) |
-| `datetime` | string | Filters results by datetime (required) |
+| `risk_service_id` | string | Risk service id (required when querying for risk_change) |
+| `type` | string | Comma separated string, filters results by event type (medication, condition, encounter, and risk_change) |
 | `start_time` | string | Filters results by start time (required for risk change events) |
 | `end_time` | string | Filters results by end time |
-| `old_value` | string | Filters results by old risk value (required for risk change events) |
-| `new_value` | string | Filters results by new risk value (required for risk change events) |
 
 #### Response (HTTP 200)
 
 ```json
-{
-  "events": [
+[
     {
       "id": "576c9bbf8bd4d4bdc2ac4189",
       "type": "medication_start",
       "display_name": "Sorafenib Oral Tablet",
-      "datetime": "2015-07-06T00:00:00Z",
-      "start_date": "2015-07-06T00:00:00Z",
-      "end_date": null,
-      "old_value": null,
-      "new_value": null,
-      "created_at": "2017-01-06T00:00:00Z"
+      "start_date": "2015-07-06T00:00:00Z"
     },
     {
       "id": "576c9bbf8bd4d4bdc2ac4190",
       "type": "risk_change",
       "display_name": "Catastrophic Health Event",
-      "datetime": "2015-07-06T00:00:00Z",
-      "start_date": null,
-      "end_date": null,
+      "start_date": 2015-07-06T00:00:00Z,
+      "end_date": 2017-07-06T00:00:00Z,
       "old_value": 3,
-      "new_value": 2,
-      "created_at": "2017-01-06T00:00:00Z"
+      "new_value": 2
     }
-  ]
-}
+]
 ```
