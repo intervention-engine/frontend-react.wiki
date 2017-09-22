@@ -319,6 +319,8 @@ _empty response_
 |------|------|-------------|
 | `date` | date | The date the huddle will occur on. Expected to be a ISO 8601 formatted date without timestamp: `YYYY-MM-DD` |
 | `patient_id` | string | The patient to add |
+| `huddle_id` | string | The huddle the patient is being added to |
+| `reason` | string | Reason code for being added. Ex. `RISK_CODE` |
 
 #### Behavior
 
