@@ -153,7 +153,15 @@ _empty response_
         "middle_initial": null,
         "full": "Jacqueline Banks9849"
       },
-      "next_huddle_id": "576c9bbf8bd4a4bdc2ac2038",
+      "next_huddle": {
+        "care_team_name": "Care Team A",
+        "huddle_date": "2017-02-12T15:04:43-05:00",
+        "huddle_id": "576c9bcc8bd4d4bdc2ac42b4",
+        "reason": "Manually Added",
+        "reason_type": "MANUAL_ADDITION",
+        "reviewed": true,
+        "reviewed_at": "2017-02-15T22:42:37-04:00"
+      },
       "recent_risk_assessment": {
         "id": "576c9bcf8bd4d4bdc2ac481c",
         "risk_assessment_group_id": "576c9bcc8bd4d4bdc2ac429d",
